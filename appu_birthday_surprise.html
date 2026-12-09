@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Appu ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#080d20,#182b4c,#080d20);color:white;font-family:Arial,sans-serif;text-align:center;min-height:100vh}
+.container{max-width:650px;margin:auto;padding:45px 20px;position:relative;z-index:1}
+h1,h2{color:#ffd778}h1{font-size:clamp(30px,7vw,40px)}p{line-height:1.9;font-size:17px}
+button{background:#e8bd68;color:#10182b;border:0;padding:15px 26px;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer;margin:15px}
+.card{background:#ffffff12;border:1px solid #ffffff35;border-radius:22px;padding:25px;margin:25px 0}
+.hidden{display:none}.emoji{font-size:65px}.small{color:#d9d9d9;font-size:14px}
+.star{position:fixed;color:#ffd778;animation:blink 2s infinite alternate;pointer-events:none}
+@keyframes blink{from{opacity:.2}to{opacity:1}}.fade{animation:fade 1.2s ease}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+</style></head><body><div class="container">
+<div id="first" class="fade"><div class="emoji">🎁</div><h1>Hey Appu! ❤️</h1>
+<p>Oiii! 😂 Before you do anything...</p><p>Someone has prepared something special for you.</p>
+<p class="small">A little surprise from someone who cares about you.</p>
+<button onclick="openGift()">OPEN YOUR SURPRISE 🎁</button></div>
+<div id="main" class="hidden"><div class="emoji">🎂</div><h1>HAPPY BIRTHDAY!</h1><h2>VYSHNAV (APPU) ❤️</h2>
+<p>December 10, 2000 — A special person was born!</p>
+<div class="card fade"><h2>😂 First, A Little Roast!</h2><p>Happy Birthday, Appu!</p><p>Another year older, but maturity is still loading... 😂</p><p>Thanks for being my personal headache, unpaid therapist and permanent partner in random nonsense!</p></div>
+<div class="card fade"><h2>💛 Why You Are Special</h2><p>Not everyone gets a friend who stays beside them through every situation.</p><p>You're one of those rare people who makes others feel supported, cared for and never alone.</p><p>And I'm genuinely lucky to have you as my best friend.</p></div>
+<div class="card fade"><h2>💌 A Letter From My Heart</h2>
+<p>Happy Birthday, Vyshnav! ❤️</p>
+<p>Some people come into our lives and become more than just friends. You are one of those people for me.</p>
+<p>I honestly don't know how to put into words how much you mean to me. Thank you for always being there for me, for standing beside me no matter what, for listening to me, and for making me feel that I'm never alone.</p>
+<p>You have a beautiful heart, and I hope you never change that. I may not say it every day, but I genuinely appreciate every little thing you do for me.</p>
+<p>Thank you for being my safe place, my biggest supporter, my personal headache 😂 and one of the most special people in my life.</p>
+<p>On your birthday, I wish you all the happiness, success, love and peace that you truly deserve. May all your dreams come true.</p>
+<p>No matter how busy life gets or how much things change, I hope our friendship always stays this special.</p>
+<p><b>Thank you for being YOU. I'm really lucky to have a best friend like you. ❤️</b></p>
+<p>Stay happy, stay crazy, and never stop being the amazing person you are.</p>
+<p><b>With lots of love,<br>Your best friend ❤️</b></p></div>
+<div class="card fade"><h2>🥹 One Thing I Want You To Remember</h2>
+<p>You may not realize how much your presence means to me, but I'm truly grateful that life gave me a friend like you.</p>
+<p>Whenever you feel low, remember that someone is always wishing the best for you.</p><p>I'll always be cheering for you. Keep smiling, Appu! ❤️</p></div>
+<div class="card"><div class="emoji">🎉🎈🎊</div><h1>HAPPY BIRTHDAY APPU!</h1>
+<p>May your life be filled with happiness, beautiful memories, success and endless smiles.</p>
+<button onclick="celebrate()">ONE LAST SURPRISE ❤️</button><h2 id="final"></h2></div></div></div>
+<script>
+function openGift(){document.getElementById('first').style.display='none';document.getElementById('main').style.display='block';window.scrollTo(0,0)}
+function celebrate(){document.getElementById('final').innerHTML="❤️ APPU, YOU ARE STUCK WITH THIS FRIEND FOREVER! 😂";
+for(let i=0;i<60;i++){let s=document.createElement('span');s.innerHTML=['✨','🎉','💛','🎊','❤️'][i%5];s.style.position='fixed';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.fontSize='25px';s.style.pointerEvents='none';s.style.zIndex='10';document.body.appendChild(s);setTimeout(()=>s.remove(),3000)}}
+for(let i=0;i<35;i++){let s=document.createElement('span');s.className='star';s.innerHTML='✦';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=Math.random()*2+'s';document.body.appendChild(s)}
+</script></body></html>
